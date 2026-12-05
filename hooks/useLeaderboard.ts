@@ -1,7 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { PlayerData } from '../types/PlayerTypes';
-
-export type LeaderboardType = '1v1' | '2v2';
+import { LeaderboardType, PlayerData } from '../types/PlayerTypes';
 
 interface UseLeaderboardReturn {
   data: PlayerData[];

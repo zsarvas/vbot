@@ -71,6 +71,10 @@ const PlayerProfile: React.FC = () => {
     {
       tab: '1v1 Leader Board',
       component: <div />
+    },
+    {
+      tab: '3v3 Leader Board',
+      component: <div />
     }
   ], []);
 

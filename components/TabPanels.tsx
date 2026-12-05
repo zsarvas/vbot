@@ -84,32 +84,21 @@ export const HomePanel = memo<TabPanelProps>(({ playerData, loading, error }) =>
 
 HomePanel.displayName = 'HomePanel';
 
-export const Leaderboard2v2Panel = memo<TabPanelProps>(({ playerData, loading, error }) => {
+interface LeaderboardPanelProps extends TabPanelProps {
+  title: string;
+}
+
+export const LeaderboardPanel = memo<LeaderboardPanelProps>(({ playerData, loading, error, title }) => {
   return (
     <Container size="xl" px="md">
       <TableComponent 
         playerData={playerData}
         loading={loading}
         error={error}
-        title="2v2 Leaderboard"
+        title={title}
       />
     </Container>
   );
 });
 
-Leaderboard2v2Panel.displayName = 'Leaderboard2v2Panel';
-
-export const Leaderboard1v1Panel = memo<TabPanelProps>(({ playerData, loading, error }) => {
-  return (
-    <Container size="xl" px="md">
-      <TableComponent 
-        playerData={playerData}
-        loading={loading}
-        error={error}
-        title="1v1 Leaderboard"
-      />
-    </Container>
-  );
-});
-
-Leaderboard1v1Panel.displayName = 'Leaderboard1v1Panel'; 
+LeaderboardPanel.displayName = 'LeaderboardPanel';
